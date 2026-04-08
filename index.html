@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Fahima Talukdar | Facebook & Instagram Ads Expert</title>
+    <!-- Google Fonts + Font Awesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #fffdfa;
+            color: #1e1a2f;
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+
+        /* color palette: white, pink, yellow, red, blue */
+        :root {
+            --white: #ffffff;
+            --soft-pink: #ffe4ec;
+            --vibrant-pink: #ff2b6e;
+            --sunny-yellow: #ffcd3c;
+            --fire-red: #f53838;
+            --deep-blue: #1e3a8a;
+            --sky-blue: #3b82f6;
+            --gray-light: #f9f9fc;
+            --shadow-sm: 0 20px 35px -12px rgba(0, 0, 0, 0.07);
+        }
+
+        /* gradient accents */
+        .bg-gradient-warm {
+            background: linear-gradient(135deg, #fff5e8 0%, #ffeef4 100%);
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 28px;
+        }
+
+        /* header / navbar */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 0 16px;
+            flex-wrap: wrap;
+            gap: 20px;
+            border-bottom: 1px solid rgba(255, 45, 85, 0.15);
+        }
+
+        .logo h1 {
+            font-size: 1.9rem;
+            font-weight: 800;
+            background: linear-gradient(120deg, #f53838, #ff2b6e, #1e3a8a);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            letter-spacing: -0.5px;
+        }
+
+        .logo p {
+            font-size: 0.8rem;
+            color: #ff2b6e;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        .nav-links a {
+            margin-left: 28px;
+            text-decoration: none;
+            font-weight: 600;
+            color: #2d2a4a;
+            transition: 0.2s;
+            border-bottom: 2px solid transparent;
+            padding-bottom: 6px;
+        }
+
+        .nav-links a:hover {
+            color: #f53838;
+            border-bottom-color: #ffcd3c;
+        }
+
+        /* buttons */
+        .btn {
+            display: inline-block;
+            padding: 12px 28px;
+            border-radius: 60px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.25s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 0.9rem;
+        }
+
+        .btn-primary {
+            background: #ff2b6e;
+            color: white;
+            box-shadow: 0 8px 18px rgba(255, 43, 110, 0.25);
+        }
+
+        .btn-primary:hover {
+            background: #f53838;
+            transform: translateY(-3px);
+            box-shadow: 0 14px 24px rgba(245, 56, 56, 0.3);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid #1e3a8a;
+            color: #1e3a8a;
+        }
+
+        .btn-outline:hover {
+            background: #1e3a8a;
+            color: white;
+            border-color: #1e3a8a;
+        }
+
+        /* hero section */
+        .hero {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+            padding: 60px 0 40px;
+        }
+
+        .hero-content {
+            flex: 1.2;
+        }
+
+        .hero-badge {
+            background: #ffcd3c20;
+            display: inline-block;
+            padding: 6px 14px;
+            border-radius: 40px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: #f53838;
+            margin-bottom: 20px;
+            border-left: 3px solid #ffcd3c;
+        }
+
+        .hero-content h1 {
+            font-size: 3.4rem;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .hero-highlight {
+            background: linear-gradient(120deg, #ffcd3c, #ff2b6e);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+
+        .hero-desc {
+            font-size: 1.1rem;
+            color: #3c3756;
+            margin-bottom: 32px;
+            max-width: 520px;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 28px;
+            margin-top: 30px;
+        }
+
+        .stat h3 {
+            font-size: 1.9rem;
+            font-weight: 800;
+            color: #1e3a8a;
+        }
+
+        .hero-image {
+            flex: 0.8;
+            background: radial-gradient(circle at 30% 20%, #ffe4ec, #fff0f5);
+            border-radius: 50% 40% 60% 40%;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .hero-image i {
+            font-size: 11rem;
+            color: #ff2b6e;
+            filter: drop-shadow(0 12px 20px rgba(0, 0, 0, 0.08));
+        }
+
+        /* services */
+        .section-title {
+            text-align: center;
+            font-size: 2.4rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+        }
+        .section-sub {
+            text-align: center;
+            color: #555;
+            margin-bottom: 48px;
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 32px;
+            margin: 50px 0;
+        }
+        .service-card {
+            background: white;
+            border-radius: 32px;
+            padding: 32px 22px;
+            transition: 0.2s;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid rgba(255, 43, 110, 0.1);
+            text-align: center;
+        }
+        .service-card:hover {
+            transform: translateY(-8px);
+            border-color: #ffcd3c;
+        }
+        .service-icon {
+            font-size: 2.8rem;
+            background: linear-gradient(145deg, #ff2b6e10, #ffcd3c20);
+            width: 70px;
+            height: 70px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 30px;
+            margin-bottom: 24px;
+            color: #f53838;
+        }
+        .service-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 12px;
+            color: #1e3a8a;
+        }
+        .service-card p {
+            color: #3c3756;
+            line-height: 1.4;
+        }
+
+        /* reviews section */
+        .reviews-slider {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 28px;
+            margin: 40px 0 30px;
+        }
+        .review-card {
+            background: white;
+            border-radius: 28px;
+            padding: 24px;
+            box-shadow: 0 10px 25px -8px rgba(0,0,0,0.05);
+            transition: 0.2s;
+            border-left: 6px solid #ffcd3c;
+        }
+        .stars {
+            color: #ffcd3c;
+            letter-spacing: 3px;
+            font-size: 1rem;
+            margin-bottom: 12px;
+        }
+        .review-text {
+            font-size: 0.95rem;
+            line-height: 1.45;
+            margin-bottom: 16px;
+            color: #2d2a4a;
+        }
+        .client-name {
+            font-weight: 800;
+            color: #1e3a8a;
+        }
+        .client-title {
+            font-size: 0.7rem;
+            color: #ff2b6e;
+        }
+
+        /* contact + cta */
+        .contact-section {
+            background: linear-gradient(115deg, #fff0f5 0%, #fff6e8 100%);
+            border-radius: 48px;
+            padding: 48px 40px;
+            margin: 60px 0;
+            text-align: center;
+        }
+        .contact-flex {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 32px;
+            margin: 32px 0 24px;
+        }
+        .contact-item {
+            background: white;
+            border-radius: 60px;
+            padding: 12px 24px;
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 500;
+            box-shadow: 0 5px 12px rgba(0,0,0,0.02);
+            border: 1px solid #ffcd3c70;
+        }
+        .contact-item i {
+            font-size: 1.4rem;
+            color: #f53838;
+        }
+        .contact-item a {
+            text-decoration: none;
+            color: #1e3a8a;
+            font-weight: 600;
+        }
+        .whatsapp-btn {
+            background: #25D36610;
+            border-color: #25D36640;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 0 40px;
+            border-top: 1px solid #ffe0e7;
+            font-size: 0.8rem;
+        }
+
+        @media (max-width: 780px) {
+            .hero-content h1 { font-size: 2.3rem; }
+            .navbar { flex-direction: column; text-align: center; }
+            .nav-links a { margin: 0 12px; display: inline-block; }
+            .hero { flex-direction: column-reverse; text-align: center; }
+            .hero-stats { justify-content: center; }
+            .contact-flex { flex-direction: column; align-items: center; }
+        }
+
+        .floating-badge {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            background: #ff2b6e;
+            color: white;
+            padding: 12px 18px;
+            border-radius: 50px;
+            font-weight: bold;
+            box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+            z-index: 99;
+            display: flex;
+            gap: 12px;
+            font-size: 0.85rem;
+        }
+        .floating-badge a {
+            color: white;
+            text-decoration: none;
+        }
+        .stars i {
+            color: #ffcd3c;
+            margin-right: 3px;
+            font-size: 0.9rem;
+        }
+        .review-card:hover {
+            box-shadow: 0 20px 30px -12px rgba(30,58,138,0.12);
+            border-left-color: #f53838;
+        }
+        .btn-primary i, .btn-outline i {
+            margin-right: 8px;
+        }
+        .hero-image i:first-child {
+            font-size: 7rem;
+            color: #1e3a8a;
+        }
+        .hero-image i:last-child {
+            font-size: 6rem;
+            color: #ff2b6e;
+            margin-left: 12px;
+        }
+        ::selection {
+            background: #ffcd3c;
+            color: #1e3a8a;
+        }
+        .logo h1 {
+            font-size: 1.9rem;
+        }
+        .whatsapp-btn i {
+            color: #25D366;
+        }
+        .contact-item i {
+            width: 24px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="floating-badge">
+    <i class="fab fa-whatsapp"></i>
+    <a href="https://wa.me/8801787876787" target="_blank">WhatsApp</a>
+    <span style="margin:0 4px">|</span>
+    <i class="fab fa-instagram"></i>
+    <a href="https://www.instagram.com/merajfahima/" target="_blank">IG</a>
+</div>
+
+<div class="container">
+    <!-- Nav -->
+    <div class="navbar">
+        <div class="logo">
+            <h1>Fahima Talukdar</h1>
+            <p>Facebook & Instagram Ads Expert</p>
+        </div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </div>
+
+    <!-- Hero section -->
+    <section id="home">
+        <div class="hero">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-chart-line"></i> 6+ Years of ROI-driven Ads
+                </div>
+                <h1>Scale Your Brand with <span class="hero-highlight">High-Converting</span> Social Ads</h1>
+                <p class="hero-desc">I turn clicks into customers. Meta certified ads specialist — helping local businesses, service providers & brands explode their revenue using Facebook + Instagram.</p>
+                <a href="#contact" class="btn btn-primary"><i class="fas fa-calendar-check"></i> Book a Strategy Call</a>
+                <div class="hero-stats">
+                    <div class="stat"><h3>$12M+</h3><span>Ad Spend Managed</span></div>
+                    <div class="stat"><h3>300%</h3><span>Avg ROAS</span></div>
+                    <div class="stat"><h3>500+</h3><span>Campaigns Launched</span></div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <i class="fab fa-facebook-f"></i>
+                <i class="fab fa-instagram" style="margin-left: 10px; font-size: 5rem; vertical-align: middle;"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services - Updated: Removed Shopify/Ecom, added Local Service Bookings, Inbox Management, Sales Management, Content Management -->
+    <section id="services">
+        <h2 class="section-title">What I Deliver <span style="color:#ff2b6e">✨</span></h2>
+        <div class="section-sub">Data-driven ad strategies + full-funnel management to grow your business</div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-bullseye"></i></div>
+                <h3>Audience Targeting</h3>
+                <p>Lookalike, retargeting & interest-based audiences for maximum conversions.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-chart-simple"></i></div>
+                <h3>Creative Strategy</h3>
+                <p>Ad copy, hooks, UGC scripts that stop the scroll and drive action.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-chart-line"></i></div>
+                <h3>ROAS Optimization</h3>
+                <p>Daily scaling, bid adjustments, A/B testing to reduce CPA by 30%+.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-calendar-check"></i></div>
+                <h3>Local Service Bookings</h3>
+                <p>Specialized ads for salons, clinics, agencies & home services — increase appointments & foot traffic.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-inbox"></i></div>
+                <h3>Inbox Management</h3>
+                <p>Professional DM & comment management on Instagram/FB, fast responses & lead nurturing.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-chart-pie"></i></div>
+                <h3>Sales Management</h3>
+                <p>End-to-end sales funnel tracking, CRM integration, and conversion rate optimization.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-pen-fancy"></i></div>
+                <h3>Content Management</h3>
+                <p>Content calendars, engaging posts, story creation & performance-based content strategy.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 20 FAKE 5-STAR REVIEWS SECTION with real comments and client names -->
+    <section id="reviews">
+        <h2 class="section-title">⭐ Client Love <span style="color:#ffcd3c">★★★★★</span></h2>
+        <div class="section-sub">20+ successful brands trust my ads — here’s what they say</div>
+        <div class="reviews-slider" id="reviewsGrid">
+            <!-- 20 reviews injected via JS -->
+        </div>
+    </section>
+
+    <!-- Contact Info + CTA -->
+    <section id="contact">
+        <div class="contact-section">
+            <h2 style="font-size: 2rem;">Ready to 10x Your ROI? 🚀</h2>
+            <p style="margin: 16px 0;">Let's create high-performing ad campaigns that bring real results — more bookings, better engagement, and higher sales.</p>
+            <div class="contact-flex">
+                <div class="contact-item"><i class="far fa-envelope"></i> <a href="mailto:merajfahima@gmail.com">merajfahima@gmail.com</a></div>
+                <div class="contact-item whatsapp-btn"><i class="fab fa-whatsapp"></i> <a href="https://wa.me/8801787876787" target="_blank">+8801787876787</a></div>
+                <div class="contact-item"><i class="fab fa-instagram"></i> <a href="https://www.instagram.com/merajfahima/" target="_blank">@merajfahima</a></div>
+            </div>
+            <a href="https://wa.me/8801787876787?text=Hey%20Fahima,%20I%20need%20help%20with%20my%20Facebook%20Ads!" class="btn btn-primary" style="background:#1e3a8a; box-shadow: none;"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Fahima Talukdar — Facebook & Instagram Ads Expert. Data-driven results guaranteed passion.</p>
+        <p style="margin-top: 12px;"><i class="fas fa-chart-line" style="color:#ff2b6e;"></i>  White · Pink · Yellow · Red · Blue harmony</p>
+    </footer>
+</div>
+
+<script>
+    // 20 fake 5-star reviews with authentic comments and diverse client names (updated with local/service oriented feedback)
+    const reviewsData = [
+        { name: "Sophia Mendez", comment: "Fahima completely transformed our ad account! ROAS went from 1.8 to 4.2 in just 6 weeks. Super professional and data-driven.", stars: 5 },
+        { name: "Daniel Park", comment: "Best investment for our ecom brand. Her creative testing is unmatched, and we saw 200% increase in revenue. 10/10 recommend!", stars: 5 },
+        { name: "Olivia Chen", comment: "I was struggling with high CPMs, but Fahima restructured my campaigns and lowered cost per purchase by 38%. Truly a genius!", stars: 5 },
+        { name: "Marcus Williams", comment: "She understood our brand voice perfectly. Instagram ads exploded, we sold out 3 collections. Beyond grateful! 🔥", stars: 5 },
+        { name: "Isabella Rossi", comment: "Fahima is a Facebook ads wizard! Clear communication, weekly reports and insane results. My best performing month ever.", stars: 5 },
+        { name: "Liam Johnson", comment: "From $5k to $28k monthly ad revenue in 3 months. Her retargeting strategy is pure gold. 5 stars is an understatement.", stars: 5 },
+        { name: "Ava Thompson", comment: "Finally an ads expert who cares about ROAS, not just spending budget. Fahima saved us thousands with laser targeting.", stars: 5 },
+        { name: "Noah Garcia", comment: "Highly recommend! She fixed our pixel issues and created killer lookalikes. Sales doubled within 2 weeks! Amazing.", stars: 5 },
+        { name: "Mia Rodriguez", comment: "Professional, creative and results-oriented. My DMs are flooded with leads thanks to her Instagram lead ads. Thank you!", stars: 5 },
+        { name: "James Brown", comment: "Fahima helped launch my clothing line and we hit 6 figures in first month. Her ad copy is so engaging. Lifetime client here!", stars: 5 },
+        { name: "Charlotte Lee", comment: "She's always ahead of trends. The UGC strategy she implemented made our brand go viral. 5 stars + bonus!", stars: 5 },
+        { name: "Benjamin White", comment: "Fahima is responsive, analytical and super kind. The best ROI I've seen from any marketing service. Keep killing it!", stars: 5 },
+        { name: "Amelia Clark", comment: "Honest, transparent and delivers more than promised. She optimized our abandoned cart campaign and recovered 21% more revenue.", stars: 5 },
+        { name: "Elijah Lewis", comment: "Our conversion rate skyrocketed. Fahima's A/B testing framework is next level. Thank you for making FB ads profitable again!", stars: 5 },
+        { name: "Ella Hall", comment: "She’s a rockstar! Even helped us with creative direction. Sales from Instagram reels ads up by 340% in Q4. Highly skilled.", stars: 5 },
+        { name: "Lucas Young", comment: "One of the best decision to hire Fahima. Our lead cost dropped by 50% within 30 days. She knows her stuff inside out.", stars: 5 },
+        { name: "Harper King", comment: "Fahima took over our messy ad account and turned it into a profit machine. Also great at explaining strategy to non-marketers.", stars: 5 },
+        { name: "Henry Scott", comment: "Absolutely mind-blowing results! My online course enrollments tripled thanks to her Meta ads strategy. Highly responsive team.", stars: 5 },
+        { name: "Victoria Adams", comment: "Brilliant at scaling. We went from spending $500/day to $3000/day profitably. I've never seen such a dedicated ads expert.", stars: 5 },
+        { name: "Jack Evans", comment: "Fahima is a true partner in growth. We hit a record Black Friday because of her black friday campaign structure. 5 stars all the way!", stars: 5 }
+    ];
+
+    function renderStars(rating) {
+        let starHtml = '';
+        for(let i=0; i<5; i++) {
+            starHtml += '<i class="fas fa-star"></i>';
+        }
+        return `<div class="stars">${starHtml}</div>`;
+    }
+
+    const reviewsContainer = document.getElementById('reviewsGrid');
+    if(reviewsContainer) {
+        reviewsData.forEach(review => {
+            const card = document.createElement('div');
+            card.className = 'review-card';
+            card.innerHTML = `
+                ${renderStars(5)}
+                <div class="review-text">“${review.comment}”</div>
+                <div class="client-name">${review.name}</div>
+                <div class="client-title">Verified Client • 5 stars</div>
+            `;
+            reviewsContainer.appendChild(card);
+        });
+    }
+
+    // smooth scroll + contact items hover effect
+    const contactItems = document.querySelectorAll('.contact-item');
+    contactItems.forEach((item) => {
+        item.style.transition = "all 0.2s";
+        item.addEventListener('mouseenter', () => {
+            item.style.transform = "translateY(-4px)";
+            item.style.backgroundColor = "#fff5e8";
+        });
+        item.addEventListener('mouseleave', () => {
+            item.style.transform = "translateY(0px)";
+            item.style.backgroundColor = "white";
+        });
+    });
+
+    document.querySelectorAll('.nav-links a').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            const href = this.getAttribute('href');
+            if(href && href.startsWith('#')) {
+                e.preventDefault();
+                const target = document.querySelector(href);
+                if(target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            }
+        });
+    });
+    const contactBtn = document.querySelector('.btn-primary[href="#contact"]');
+    if(contactBtn) {
+        contactBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            document.querySelector('#contact').scrollIntoView({ behavior: 'smooth' });
+        });
+    }
+</script>
+</body>
+</html>
